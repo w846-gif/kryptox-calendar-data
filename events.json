@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:09:12.267Z",
+  "updatedAt": "2026-11-30T10:20:04.635Z",
   "count": 106,
   "events": [
     {
@@ -165,7 +165,7 @@
     {
       "title": "Net Lending to Individuals m/m",
       "country": "GBP",
-      "date": "2026-11-30T04:30:00-05:00",
+      "date": "2026-11-30T04:32:00-05:00",
       "impact": "Low",
       "forecast": "5.6B",
       "previous": "5.8B"

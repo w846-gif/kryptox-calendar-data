@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:17:28.617Z",
+  "updatedAt": "2026-12-10T05:53:06.243Z",
   "count": 105,
   "events": [
     {
@@ -471,7 +471,7 @@
       "country": "USD",
       "date": "2026-12-09T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "3.65B",
+      "forecast": "3.65M",
       "previous": "3.75M"
     },
     {
